@@ -1,0 +1,6 @@
+# MULTIPLIED LINKS (5 total across 1 sites via standard):
+https://cdn.jsdelivr.net/gh/6xh1/northstar-ajggq@main/v0001/northstar.svg
+https://fastly.jsdelivr.net/gh/6xh1/northstar-ajggq@main/v0001/northstar.svg
+https://gcore.jsdelivr.net/gh/6xh1/northstar-ajggq@main/v0001/northstar.svg
+https://testingcf.jsdelivr.net/gh/6xh1/northstar-ajggq@main/v0001/northstar.svg
+https://cdn.statically.io/gh/6xh1/northstar-ajggq/main/v0001/northstar.svg
